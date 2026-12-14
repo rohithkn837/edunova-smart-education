@@ -1,0 +1,11 @@
+{
+  "courses": [
+    {"id":1,"title":"Web Development","category":"Technology","level":"Beginner","lessons":12,"duration":"4 weeks","description":"Build responsive websites with HTML, CSS and JavaScript.","color":"violet","icon":"⌘"},
+    {"id":2,"title":"Python Programming","category":"Programming","level":"Beginner","lessons":16,"duration":"6 weeks","description":"Learn Python fundamentals and create useful projects.","color":"blue","icon":"🐍"},
+    {"id":3,"title":"Data Science Basics","category":"Technology","level":"Intermediate","lessons":10,"duration":"5 weeks","description":"Explore data, visualisation and practical analysis.","color":"orange","icon":"◫"},
+    {"id":4,"title":"Communication Skills","category":"Personal Growth","level":"All levels","lessons":8,"duration":"3 weeks","description":"Improve presentations, teamwork and confidence.","color":"green","icon":"✦"}
+  ],
+  "progress":[{"courseId":1,"completed":7,"total":12},{"courseId":2,"completed":4,"total":16}],
+  "quizResults":[],
+  "questions":[]
+}
